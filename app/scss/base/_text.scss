@@ -1,0 +1,39 @@
+.text {
+  &-blue {
+    color: #0e35ff;
+  }
+  &-ms {
+    font-size: 22px;
+  }
+  &-m {
+    font-weight: 500;
+  }
+  &-b {
+    font-weight: 700;
+  }
+  &-center {
+    text-align: center;
+  }
+  &-right {
+    text-align: right;
+  }
+  &-link {
+    font-family: Montserrat;
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 15px;
+    cursor: pointer;
+  }
+  &-red {
+    color: #c3002b;
+  }
+  &-blue {
+    color: #0e35ff;
+  }
+  &-green {
+    color: #2ddd84;
+  }
+  &-underline {
+    text-decoration: underline;
+  }
+}

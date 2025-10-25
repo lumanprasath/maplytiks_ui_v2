@@ -1,0 +1,193 @@
+// <=============================BAR CHART==================================>
+
+.y-axis > .tick > line {
+  stroke-dasharray: 4, 4;
+  stroke-opacity: 0.05;
+  stroke-linecap: 'round';
+  stroke: '#e1e6ec';
+}
+
+.y-axis > g.tick:nth-child(odd) > text {
+  display: none;
+}
+
+.y2-axis > g.tick:nth-child(even) > text {
+  display: none;
+}
+
+.y3-axis > g.tick:nth-child(even) > text {
+  display: none;
+}
+
+.y4-axis > g.tick:nth-child(odd) > text {
+  display: none;
+}
+
+.x-axis-label > p {
+  color: #140f12;
+  font-family: 'Montserrat';
+  font-size: 11px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 2.5;
+}
+
+.x-axis > path {
+  display: none;
+}
+
+.x-axis > .tick > line {
+  display: none;
+}
+
+.x-axis > .tick > text {
+  fill: #140f12;
+  font-weight: 800;
+  font-size: 11px;
+  font-family: 'Montserrat';
+}
+
+.y-axis > path {
+  display: none;
+}
+
+.y-axis > .tick > text {
+  fill: #0e35ff;
+  font-weight: 600;
+  font-size: 11px;
+  font-family: 'Montserrat';
+}
+
+.y2-axis > path {
+  display: none;
+}
+
+.y2-axis > .tick > line {
+  display: none;
+}
+
+.y2-axis > .tick > text {
+  fill: #2ddd84;
+  font-weight: 600;
+  font-size: 11px;
+  font-family: 'Montserrat';
+}
+
+.y3-axis > path {
+  display: none;
+}
+
+.y3-axis > .tick > line {
+  display: none;
+}
+
+.y3-axis > .tick > text {
+  fill: #49c9ff;
+  font-weight: 600;
+  font-size: 11px;
+  font-family: 'Montserrat';
+}
+
+.y4-axis > path {
+  display: none;
+}
+
+.y4-axis > .tick > line {
+  display: none;
+}
+
+.y4-axis > .tick > text {
+  fill: #c3002b;
+  font-weight: 600;
+  font-size: 11px;
+  font-family: 'Montserrat';
+}
+
+.y-axis > g:nth-child(2) > line {
+  display: none;
+}
+
+.y-axis > .tick > line:nth-child(2) {
+  display: none;
+}
+
+.y-axis > .tick > line {
+  transform: translate(15px, 0);
+}
+
+// <=============================DONUT CHART==================================>
+
+.donut-path {
+  shape-rendering: auto;
+}
+
+.shadow-circle-bottom {
+  filter: url(#glow) !important;
+}
+
+.shadow-circle-top {
+  filter: url(#glow) !important;
+}
+
+.donut-title-sm {
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 0.84px;
+}
+
+.donut-title-lg {
+  font-size: 21px;
+  font-weight: 500;
+  letter-spacing: 0.84px;
+}
+
+.donut-sub-title-sm {
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.84px;
+}
+
+.donut-sub-title-lg {
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.84px;
+}
+
+// <=============================Timeline CHART==================================>
+
+.x-axis-head {
+  fill: #7d8b9b;
+  font-weight: 500;
+  font-size: 12px;
+  font-family: 'Montserrat';
+}
+
+.timeline-y > g:nth-child(2) > line {
+  display: block;
+}
+
+// <=============================Race Bar CHART==================================>
+
+.raceChart-x-axis {
+  path {
+    stroke: #e1dfdf;
+  }
+  line {
+    stroke: #e1dfdf;
+  }
+  text {
+    display: none;
+  }
+}
+
+.raceChart-y-axis {
+  path {
+    stroke: #e1dfdf;
+  }
+  line {
+    display: none;
+  }
+  text {
+    fill: #020101;
+  }
+}
